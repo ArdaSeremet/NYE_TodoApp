@@ -1,0 +1,12 @@
+PROJECT_NAME           = "Task Manager"
+PROJECT_BRIEF          = "User documentation"
+OUTPUT_DIRECTORY       = docs
+INPUT                  = docs/user-guide.md
+USE_MDFILE_AS_MAINPAGE = docs/user-guide.md
+FILE_PATTERNS          = *.md
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+GENERATE_TREEVIEW      = YES
+DISABLE_INDEX          = YES
+QUIET                  = YES
+WARN_IF_UNDOCUMENTED   = NO
